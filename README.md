@@ -58,7 +58,7 @@ CP352005_68XXXXXXX-X/
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
-| **LAB03** | Lab 3: MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | PDF | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB03** | Lab 3: MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
